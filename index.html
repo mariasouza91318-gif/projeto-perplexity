@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Caju do Mar — Sorveteria Artesanal em Fortaleza</title>
+  <meta
+    name="description"
+    content="Caju do Mar é uma sorveteria artesanal em Fortaleza, próxima à Praia do Futuro, com sabores de frutas do Nordeste, lojas, carrinhos, revendas e delivery."
+  />
+  <meta property="og:title" content="Caju do Mar — Sorveteria Artesanal em Fortaleza" />
+  <meta property="og:description" content="Sorvetes artesanais com frutas do Nordeste: caju, cajá, graviola, umbu, manga, coco e muito mais." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='18' r='12' fill='%23F97316'/%3E%3Cpath d='M16 6c4 0 7 3 7 7' stroke='%232E7D32' stroke-width='3' fill='none'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "IceCreamShop",
+      "name": "Caju do Mar",
+      "description": "Sorveteria artesanal com sabores de frutas do Nordeste em Fortaleza.",
+      "servesCuisine": "Sorvete artesanal",
+      "priceRange": "$$",
+      "telephone": "+55-85-99999-9999",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. do Contorno, 1000, Exemplo",
+        "addressLocality": "Fortaleza",
+        "addressRegion": "CE",
+        "postalCode": "60100-000",
+        "addressCountry": "BR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -3.725,
+        "longitude": -38.476
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "11:00",
+        "closes": "22:00"
+      },
+      "url": "https://www.exemplo-cajudomar.com.br"
+    }
+  </script>
+</head>
+
+<body>
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="cabecalho" id="cabecalho">
+    <div class="container cabecalho__interno">
+      <a class="logo" href="#inicio">
+        <svg class="logo__icone" aria-hidden="true" viewBox="0 0 48 48">
+          <circle cx="24" cy="28" r="15" fill="var(--cor-primaria)" />
+          <path d="M24 6c7 0 12 5 12 11" stroke="var(--cor-apoio-verde)" stroke-width="4" fill="none" stroke-linecap="round" />
+          <circle cx="19" cy="26" r="2" fill="#3B2314" />
+          <circle cx="29" cy="26" r="2" fill="#3B2314" />
+          <path d="M19 33c2 3 8 3 10 0" stroke="#3B2314" stroke-width="2.5" fill="none" stroke-linecap="round" />
+        </svg>
+        <span>Caju do Mar</span>
+      </a>
+
+      <button
+        class="botao-menu"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu-principal"
+        aria-label="Abrir menu de navegação"
+      >
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+
+      <nav class="menu" id="menu-principal" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#sabores">Sabores</a></li>
+          <li><a href="#historia">Nossa história</a></li>
+          <li><a href="#onde-comprar">Onde comprar</a></li>
+          <li><a href="#loja">Loja sede</a></li>
+          <li><a href="#revendedor">Seja revendedor</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="cabecalho__acoes">
+        <a class="botao botao--fantasma" href="#cupons">Cupom do dia</a>
+        <a class="botao botao--primario" href="#delivery">Peça agora</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio" aria-labelledby="titulo-hero">
+      <div class="container hero__grade">
+        <div class="hero__texto">
+          <p class="selo selo--amarelo">Sorvete artesanal • Fortaleza</p>
+          <h1 id="titulo-hero">O sabor do Nordeste, direto pro seu verão.</h1>
+          <p>
+            Frutas típicas, receitas feitas à mão e aquele frescor de Praia do Futuro.
+            Experimente caju, cajá, graviola, umbu, coco e muito mais.
+          </p>
+          <div class="hero__botoes">
+            <a class="botao botao--primario" href="#sabores">Ver sabores</a>
+            <a class="botao botao--secundario" href="#delivery">Pedir delivery</a>
+          </div>
+          <div class="cupom-destaque" id="cupom-hero" aria-live="polite"></div>
+        </div>
+
+        <div class="hero__mascote">
+          <svg class="mascote" role="img" aria-labelledby="mascote-titulo">
+            <title id="mascote-titulo">Cajuzinho, mascote da Caju do Mar, acenando</title>
+            <use href="#mascote-saudacao" />
+          </svg>
+          <p class="hero__fala">“Oi! Eu sou o Cajuzinho. Vem provar um sorvete bem fresquinho!”</p>
+        </div>
+      </div>
+      <div class="onda" aria-hidden="true">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+          <path d="M0 40C240 90 480 0 720 30s480 60 720 10v40H0Z" fill="var(--cor-fundo)" />
+        </svg>
+      </div>
+    </section>
+
+    <section class="secao" id="cupons" aria-labelledby="titulo-cupons">
+      <div class="container">
+        <h2 id="titulo-cupons">Cupom do dia</h2>
+        <p class="secao__intro">
+          Todo dia tem uma promoção diferente. Escolha o cupom de hoje, copie o código e use no delivery.
+        </p>
+        <div class="cupom-ativo" id="cupom-ativo"></div>
+        <h3 class="subtitulo">Outros dias da semana</h3>
+        <div class="carrossel" id="carrossel-cupons" aria-label="Cupons da semana"></div>
+        <div class="carrossel__controles">
+          <button class="botao botao--fantasma" type="button" data-carrossel="anterior">Anterior</button>
+          <button class="botao botao--fantasma" type="button" data-carrossel="proximo">Próximo</button>
+        </div>
+        <p class="aviso">
+          Cupons válidos apenas no dia indicado, não cumulativos, sujeitos à disponibilidade e válidos nos canais informados.
+          Nesta versão, o resgate é visual e por código.
+        </p>
+      </div>
+    </section>
+
+    <section class="secao secao--creme" id="sabores" aria-labelledby="titulo-sabores">
+      <div class="container">
+        <h2 id="titulo-sabores">Sabores do Nordeste</h2>
+        <p class="secao__intro">
+          Sorvetes artesanais com frutas selecionadas, sem corantes artificiais e com aquele gosto de casa.
+        </p>
+
+        <div class="filtros">
+          <label class="campo-busca" for="busca-sabor">
+            <span>Buscar sabor</span>
+            <input type="search" id="busca-sabor" name="busca-sabor" placeholder="Ex.: caju, manga, coco" />
+          </label>
+          <div class="chips" role="group" aria-label="Filtrar sabores por categoria">
+            <button class="chip" type="button" data-categoria="todos" aria-pressed="true">Todos</button>
+            <button class="chip" type="button" data-categoria="cremosos" aria-pressed="false">Cremosos</button>
+            <button class="chip" type="button" data-categoria="refrescantes" aria-pressed="false">Refrescantes</button>
+            <button class="chip" type="button" data-categoria="citricos" aria-pressed="false">Cítricos</button>
+            <button class="chip" type="button" data-categoria="tropicais" aria-pressed="false">Tropicais</button>
+          </div>
+        </div>
+
+        <p class="resultado-busca" id="resultado-busca" aria-live="polite"></p>
+        <div class="grade-sabores" id="grade-sabores"></div>
+      </div>
+    </section>
+
+    <section class="secao" id="historia" aria-labelledby="titulo-historia">
+      <div class="container historia__grade">
+        <div>
+          <h2 id="titulo-historia">Feito à mão, com gosto do Nordeste</h2>
+          <p>
+            A Caju do Mar nasceu para transformar frutas típicas em sorvetes frescos, cremosos e cheios de cor.
+            Cada fornada é preparada em pequenos lotes, com polpas selecionadas e muito cuidado.
+          </p>
+          <ul class="lista-destaques">
+            <li>Frutas de fornecedores regionais.</li>
+            <li>Produção artesanal em pequenos lotes.</li>
+            <li>Receitas sem corantes artificiais.</li>
+            <li>Sabores inspirados no sertão, no sertão litorâneo e na Praia do Futuro.</li>
+          </ul>
+        </div>
+        <div class="historia__arte" aria-hidden="true">
+          <svg viewBox="0 0 320 240">
+            <rect width="320" height="240" rx="24" fill="var(--cor-destaque)" />
+            <circle cx="90" cy="150" r="42" fill="var(--cor-primaria)" />
+            <circle cx="160" cy="130" r="42" fill="var(--cor-pitanga)" />
+            <circle cx="230" cy="150" r="42" fill="var(--cor-apoio-verde)" />
+            <path d="M40 60c40-20 80-20 120 0s80 20 120 0" stroke="#3B2314" stroke-width="6" fill="none" stroke-linecap="round" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao--creme" id="onde-comprar" aria-labelledby="titulo-onde-comprar">
+      <div class="container">
+        <h2 id="titulo-onde-comprar">Onde comprar</h2>
+        <div class="grade-canais" id="grade-canais"></div>
+
+        <h3 class="subtitulo">Carrinhos da marca</h3>
+        <ul class="lista-pontos" id="lista-carrinhos"></ul>
+
+        <h3 class="subtitulo">Revendas parceiras</h3>
+        <ul class="lista-pontos" id="lista-revendas"></ul>
+      </div>
+    </section>
+
+    <section class="secao" id="loja" aria-labelledby="titulo-loja">
+      <div class="container loja__grade">
+        <div>
+          <h2 id="titulo-loja">Loja sede</h2>
+          <p>
+            <strong>Endereço exemplo:</strong> Av. do Contorno, 1000 — Praia do Futuro, Fortaleza/CE.<br />
+            <strong>Horário exemplo:</strong> todos os dias, das 11h às 22h.
+          </p>
+          <a class="botao botao--primario" href="https://www.openstreetmap.org/?mlat=-3.725&mlon=-38.476#map=16/-3.725/-38.476" target="_blank" rel="noopener">
+            Como chegar
+          </a>
+        </div>
+        <div class="mapa">
+          <iframe
+            title="Mapa exemplo da loja Caju do Mar, próximo à Praia do Futuro"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-38.486%2C-3.735%2C-38.466%2C-3.715&layer=mapnik&marker=-3.725%2C-38.476"
+            loading="lazy"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao--creme" id="delivery" aria-labelledby="titulo-delivery">
+      <div class="container entrega__grade">
+        <div>
+          <h2 id="titulo-delivery">Delivery e pedidos</h2>
+          <p>
+            Peça pelo WhatsApp, retire na loja ou acompanhe nossos carrinhos pela cidade.
+            O número e os links de aplicativos abaixo são exemplos editáveis.
+          </p>
+          <div class="hero__botoes">
+            <a class="botao botao--primario" id="botao-whatsapp-delivery" href="#" target="_blank" rel="noopener">
+              Pedir pelo WhatsApp
+            </a>
+            <a class="botao botao--secundario" href="#onde-comprar">Ver canais</a>
+          </div>
+          <p class="aviso">Espaços para iFood, Rappi e 99Food podem ser conectados aqui.</p>
+        </div>
+        <div class="entrega__mascote" aria-hidden="true">
+          <svg class="mascote" role="img" aria-labelledby="mascote-entrega">
+            <title id="mascote-entrega">Cajuzinho segurando um sorvete</title>
+            <use href="#mascote-comendo" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="tia-sol" aria-labelledby="titulo-tia-sol">
+      <div class="container apresentacao__grade">
+        <div class="apresentacao__avatar" aria-hidden="true">
+          <svg viewBox="0 0 240 240" role="img" aria-labelledby="avatar-tia-sol">
+            <title id="avatar-tia-sol">Ilustração estilizada de Tia Sol</title>
+            <circle cx="120" cy="120" r="110" fill="var(--cor-destaque)" />
+            <circle cx="120" cy="100" r="46" fill="#8D5524" />
+            <path d="M74 100c0-30 22-50 46-50s46 20 46 50" fill="#3B2314" />
+            <rect x="70" y="150" width="100" height="70" rx="30" fill="var(--cor-secundaria)" />
+            <circle cx="104" cy="100" r="5" fill="#3B2314" />
+            <circle cx="136" cy="100" r="5" fill="#3B2314" />
+            <path d="M104 118c8 8 24 8 32 0" stroke="#3B2314" stroke-width="4" fill="none" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div>
+          <p class="selo selo--rosa">Personagem fictícia</p>
+          <h2 id="titulo-tia-sol">Tia Sol apresenta</h2>
+          <p class="bordao">“Tem gosto de praia, tem gosto de casa!”</p>
+          <p>
+            Tia Sol é a apresentadora fictícia da Caju do Mar. Ela conhece cada sabor, indica a combinação
+            perfeita para o dia e garante que ninguém vá embora sem provar uma novidade.
+          </p>
+          <div class="depoimentos" id="depoimentos"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao--creme" id="revendedor" aria-labelledby="titulo-revendedor">
+      <div class="container revendedor__grade">
+        <div>
+          <h2 id="titulo-revendedor">Seja revendedor</h2>
+          <p>
+            Quer levar os sabores da Caju do Mar para sua região? Preencha o formulário e nossa equipe
+            entrará em contato. Os dados não são enviados a um servidor nesta versão.
+          </p>
+        </div>
+        <form class="formulario" id="formulario-revendedor" novalidate>
+          <div class="campo">
+            <label for="nome">Nome completo</label>
+            <input id="nome" name="nome" type="text" autocomplete="name" required />
+            <p class="erro" id="erro-nome" aria-live="polite"></p>
+          </div>
+          <div class="campo">
+            <label for="telefone">WhatsApp</label>
+            <input id="telefone" name="telefone" type="tel" inputmode="tel" autocomplete="tel" required />
+            <p class="erro" id="erro-telefone" aria-live="polite"></p>
+          </div>
+          <div class="campo">
+            <label for="cidade">Cidade</label>
+            <input id="cidade" name="cidade" type="text" autocomplete="address-level2" required />
+            <p class="erro" id="erro-cidade" aria-live="polite"></p>
+          </div>
+          <button class="botao botao--primario" type="submit">Quero ser revendedor</button>
+          <p class="aviso">Ao enviar, abriremos o WhatsApp com uma mensagem pronta para a equipe.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="secao" id="faq" aria-labelledby="titulo-faq">
+      <div class="container">
+        <h2 id="titulo-faq">Perguntas frequentes</h2>
+        <div class="acordeao" id="acordeao"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape" id="rodape">
+    <div class="container rodape__grade">
+      <div>
+        <h2>Caju do Mar</h2>
+        <p>O sabor do Nordeste, direto pro seu verão.</p>
+        <svg class="mascote mascote--pequeno" role="img" aria-labelledby="mascote-rodape">
+          <title id="mascote-rodape">Cajuzinho comemorando um cupom</title>
+          <use href="#mascote-comemorando" />
+        </svg>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <p>WhatsApp exemplo: <a href="https://wa.me/5585999999999">+55 85 99999-9999</a></p>
+        <p>E-mail exemplo: <a href="mailto:ola@cajudomar.com.br">ola@cajudomar.com.br</a></p>
+        <p>Horário exemplo: todos os dias, das 11h às 22h.</p>
+      </div>
+      <div>
+        <h3>Redes sociais</h3>
+        <ul>
+          <li><a href="#" rel="noopener">Instagram</a></li>
+          <li><a href="#" rel="noopener">Facebook</a></li>
+          <li><a href="#" rel="noopener">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container rodape__nota">
+      <p>
+        Site demonstrativo. Endereços, telefones, depoimentos e dados comerciais são exemplos fictícios e devem ser substituídos.
+      </p>
+      <p>© <span id="ano-atual"></span> Caju do Mar. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <a
+    class="botao-whatsapp"
+    id="botao-whatsapp-flutuante"
+    href="#"
+    target="_blank"
+    rel="noopener"
+    aria-label="Pedir sorvete pelo WhatsApp"
+  >
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24">
+      <path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14c-.2.6-1.2 1.2-1.7 1.2-1.4.1-3.5-1-5.3-2.8S7.4 10.6 7.5 9.2c0-.5.6-1.5 1.2-1.7.3-.1.7 0 .9.3l.9 1.6c.1.3 0 .6-.2.8l-.5.5c-.2.2-.2.5-.1.7.4.8 1.6 2 2.4 2.4.2.1.5.1.7-.1l.5-.5c.2-.2.5-.3.8-.2l1.6.9c.3.2.4.6.3.9Z" />
+    </svg>
+  </a>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="modal" id="modal-cupom" role="dialog" aria-modal="true" aria-labelledby="modal-titulo" hidden>
+    <div class="modal__caixa">
+      <h2 id="modal-titulo">Revele seu cupom</h2>
+      <p id="modal-conteudo"></p>
+      <button class="botao botao--primario" type="button" id="fechar-modal">Fechar</button>
+    </div>
+  </div>
+
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="mascote-saudacao" viewBox="0 0 160 180">
+      <ellipse cx="80" cy="100" rx="55" ry="60" fill="var(--cor-primaria)" />
+      <path d="M80 30c20 0 34 14 34 30" stroke="var(--cor-apoio-verde)" stroke-width="10" fill="none" stroke-linecap="round" />
+      <circle cx="62" cy="92" r="7" fill="#3B2314" />
+      <circle cx="98" cy="92" r="7" fill="#3B2314" />
+      <path d="M62 112c8 12 28 12 36 0" stroke="#3B2314" stroke-width="6" fill="none" stroke-linecap="round" />
+      <path d="M130 70c10-8 20-8 28 0" stroke="var(--cor-primaria)" stroke-width="12" fill="none" stroke-linecap="round" />
+    </symbol>
+    <symbol id="mascote-comendo" viewBox="0 0 160 180">
+      <ellipse cx="80" cy="105" rx="55" ry="60" fill="var(--cor-primaria)" />
+      <path d="M80 35c20 0 34 14 34 30" stroke="var(--cor-apoio-verde)" stroke-width="10" fill="none" stroke-linecap="round" />
+      <circle cx="62" cy="95" r="7" fill="#3B2314" />
+      <circle cx="98" cy="95" r="7" fill="#3B2314" />
+      <path d="M65 115h30" stroke="#3B2314" stroke-width="6" stroke-linecap="round" />
+      <path d="M105 55l20 30h-40Z" fill="var(--cor-destaque)" />
+      <circle cx="105" cy="50" r="8" fill="var(--cor-pitanga)" />
+    </symbol>
+    <symbol id="mascote-comemorando" viewBox="0 0 160 180">
+      <ellipse cx="80" cy="105" rx="55" ry="60" fill="var(--cor-primaria)" />
+      <path d="M80 35c20 0 34 14 34 30" stroke="var(--cor-apoio-verde)" stroke-width="10" fill="none" stroke-linecap="round" />
+      <path d="M55 88c5-8 15-8 20 0M85 88c5-8 15-8 20 0" stroke="#3B2314" stroke-width="6" fill="none" stroke-linecap="round" />
+      <path d="M60 115c10 14 30 14 40 0" stroke="#3B2314" stroke-width="6" fill="none" stroke-linecap="round" />
+      <path d="M120 50l12-18M132 62l18-8M126 40l6-20" stroke="var(--cor-acerola)" stroke-width="6" stroke-linecap="round" />
+    </symbol>
+  </svg>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
